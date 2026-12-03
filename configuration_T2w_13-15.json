@@ -1,0 +1,9 @@
+{
+	"path_data": "/Users/samuellestonge/Documents/datasets/philadelphia-pediatric/",
+	"include_list": "sub-105 sub-115 sub-127 sub-147 sub-166 sub-178 sub-183 sub-207 sub-219 sub-235 sub-237 sub-106 sub-109 sub-113 sub-114 sub-134 sub-175 sub-102 sub-103 sub-116 sub-131 sub-140 sub-148 sub-153 sub-216",
+	"data_type": "anat",
+	"contrast": "t2",
+	"suffix_image": "_rec-composed_T2w",
+	"last_disc": "20",
+	"alignment_method": "vertebral" 
+}
